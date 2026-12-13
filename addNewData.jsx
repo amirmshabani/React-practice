@@ -19,7 +19,7 @@ const App = () => {
       <button
         className="btn btn-secondary btn-sm"
         onClick={change}
-        disabled={item == "" ? "disabled" : null}
+        disabled={item === "" ? "disabled" : null}
       >
         add
       </button>
